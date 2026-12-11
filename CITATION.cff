@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+title: "MIOTTA-NPT: Fork for large-scale captures"
+abstract: "Configurable Tool for Network Traffic Preprocessing in IoMT Environments, modified for large capture files"
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Hendrik
+    family-names: Frederich
+    email: hendrik.frederich@th-brandenburg.de
+    affiliation: Technische Hochschule Brandenburg
+keywords:
+  - IoMT
+license: MIT
+date-released: '2026-12-11'
+references:
+  - type: software
+    title: "MIOTTA-NPT: Network Traffic Analysis Tool for IoMT and IoT Research"
+    abstract: "Configurable Tool for Network Traffic Preprocessing in IoMT Environments"
+    authors:
+      - family-names: Doménech Fons
+        given-names: Jordi
+      - family-names: Lopez
+        given-names: Oriol
+    repository-code: "https://github.com/miotta2025/network-preprocessing-tool"
+    license: MIT
+    commit: b71f3dd52e351def964b3d66c751e448e1895cef
+    year: 2025
+  - type: conference-paper
+    title: "Herramienta de preprocesamiento de tráfico IoMT para generación configurable de datasets"
+    authors:
+      - family-names: León
+        given-names: O.
+      - family-names: Martin-Faus
+        given-names: I. V.
+      - family-names: Pegueroles
+        given-names: J.
+      - family-names: Doménech
+        given-names: J.
+    collection-title: "Actas de las XVII Jornadas de Ingeniería Telemática (JITEL 2025)"
+    conference:
+      name: "XVII Jornadas de Ingeniería Telemática (JITEL 2025)"
+      city: Cáceres
+      country: ES
+    publisher:
+      name: Universidad de Extremadura
+    year: 2025
+    languages:
+      - es

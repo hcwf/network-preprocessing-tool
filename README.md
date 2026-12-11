@@ -1,4 +1,6 @@
-# MIOTTA-NPT: Network Traffic Analysis Tool for IoMT and IoT Research
+# MIOTTA-NPT: Fork for large-scale captures
+
+*Fork of [MIOTTA-NPT](https://github.com/miotta2025/network-preprocessing-tool), extended for use with large datasets.*
 
 ![MIOTTA-NPT Tool Overview](workflow.png)
 
@@ -45,12 +47,12 @@ python3 miotta_npt.py file1.pcap file2.pcap --config config/example_config.yaml
 
 The tool can be launched from any directory (e.g. `python3 /path/to/miotta_npt.py capture.pcap --config my_config.yaml`). Results are written directly into `output_dir` (relative paths are relative to the directory you launch it from).
 
-### Reproducing the published datasets
+### Reproducing the datasets used in the bachelors thesis
 
-The features of the datasets published with this tool (CICIoMT2024 and IoMT-TrafficData unified dataset, DOI [10.34810/DATA3305](https://doi.org/10.34810/DATA3305); HospNet26, DOI [10.34810/DATA3050](https://doi.org/10.34810/DATA3050)) were extracted with `config/iomt_ids_window100.yaml` (`classic` mode, `combinada`, windows of 100 packets):
+The features of the datasets were extracted with `config/bachelor_window100.yaml` (`classic` mode, `10` threads, `combinada`, windows of 100 packets, SMB dissection and TCP reassembly disabled):
 
 ```bash
-python3 miotta_npt.py capture.pcap --config config/iomt_ids_window100.yaml
+python3 miotta_npt.py capture.pcap --config config/bachelor_window100.yaml
 ```
 
 ## 🛠️ YAML Configuration File
@@ -94,8 +96,9 @@ miotta-npt/
 ├── preprocessing_tool.py         # Statistical processing
 ├── preprocessing_tool_nprint.py  # Processing with nPrint
 ├── config/
+│   ├── bachelor_window100.yaml   # configuration of the bachelors thesis
 │   ├── example_config.yaml
-│   └── iomt_ids_window100.yaml   # configuration of the published datasets
+│   └── iomt_ids_window100.yaml
 ├── output/
 ├── nprint/
 │   └── (sources + Makefile)
