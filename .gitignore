@@ -10,3 +10,4 @@ nprint/src/**/.dirstamp
 __pycache__/
 *.pyc
 output_npt/
+.venv
