@@ -1,0 +1,12 @@
+# Configuration used my bachelors thesis.
+# Output: estadisticas_combinadas_<pcap>.csv = window statistics + flow statistics averaged per window
+# (one row per window of 100 consecutive packets), plus the packet-level table paquetes_<pcap>.csv.
+mode: "classic"
+output_dir: "miotta-output/"
+threads: 10               # default = 1, limited by the cores in your CPU
+
+classic:
+  mode: combinada        # paquetes, ventana, flujos, combinada, all
+  size_of_window: 100    # packets per window
+  disable_smb_dissection: true
+  disable_tcp_reassembly: true
